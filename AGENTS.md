@@ -54,6 +54,7 @@ Python checks remain `ruff check apps workers`, `ruff format --check apps worker
 - Respect "reduce motion": use `motion-safe:` on Tailwind transitions, animations and smooth scroll (`motion-safe:scroll-smooth`). With it on, content shows at once in its final state. This app has no Motion animations or animation studio.
 - Apps with a UI: no text typed into code. All user-facing text lives in `messages/<locale>/<namespace>.json` (next-intl; `use-intl` without Next). Line breaks: `\n` in the JSON plus `whitespace-pre-line`, never `<br>`.
 - Check every UI state (loading, empty, error, disabled, …). Each shows something meant for the user, never internal codes or raw errors. No layout jumps or shifts between states.
+- Before a UI change, check it against `/Users/work/Repositories/personal/audits` (start with `audits/README.md`, then `react-ui-components/`). If a change conflicts with a rule there, say so and ask first.
 - Next.js apps: Keep shared UI (nav, sidebar, footer) in the nearest shared `layout.tsx`, so it stays in place when moving between pages.
 - Next.js apps: internal links: use `<Link>` or the Next.js router. Never `window.location` or a plain `<a>`, which reloads the whole page. A plain `<a>` is fine for outside links and downloads.
 - Keep state in the component that uses it. Move it up only when several components need it.
