@@ -18,7 +18,7 @@ provisioned by `infrastructure/docker` but are not used by the current code.
 
 ## Environment and running
 
-Use Node 26 and pnpm 12.23.0. The root `.env.example` documents the environment. Create your
+Use Node 26 and pnpm 12.26.0. The root `.env.example` documents the environment. Create your
 local `.env` from it and supply local values; never commit secrets. The web API URL comes from
 `NEXT_PUBLIC_API_BASE_URL`, defaulting to `http://localhost:8000/api`. Next.js needs this variable
 in its process environment (or `apps/web/.env.local`); a root `.env` alone is not loaded by Next.js.

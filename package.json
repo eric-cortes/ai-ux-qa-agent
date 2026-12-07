@@ -1,7 +1,7 @@
 {
   "name": "ai-ux-qa-agent",
   "private": true,
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.26.0",
   "scripts": {
     "prepare": "git rev-parse --is-inside-work-tree >/dev/null 2>&1 || exit 0; lefthook install",
     "dev": "./dev.sh",

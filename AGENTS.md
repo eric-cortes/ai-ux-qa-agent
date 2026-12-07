@@ -10,7 +10,7 @@ provisioned by `infrastructure/docker` but are not used by the current code.
 
 ## Commands
 
-Use Node 26 and pnpm 12.23.0. `pnpm dev` starts API and web; `pnpm dev:web` starts only web;
+Use Node 26 and pnpm 12.26.0. `pnpm dev` starts API and web; `pnpm dev:web` starts only web;
 `pnpm dev:browser-worker` invokes the browser worker. `pnpm build` and `pnpm start` build and
 serve web. `pnpm lint`, `pnpm lint:fix`, `pnpm format`, `pnpm format:check`, `pnpm typecheck`,
 and `pnpm check:tailwind` are individual checks; `pnpm validate` combines lint, formatting,
