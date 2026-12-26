@@ -23,7 +23,7 @@ Python checks remain `ruff check apps workers`, `ruff format --check apps worker
 - Lefthook runs ESLint with package roots `apps/web/`, `workers/browser/` and
   `packages/shared-types/`; staged paths must be relative to those roots.
 - Python is outside the JavaScript tooling scope. Do not change Python to fix JS validation.
-- CI uses `master` and `development`, with `master` retained by explicit user decision.
+- CI uses `main` and `development`; E2E runs on manual dispatch and pull requests targeting `main`.
 - Existing tracked generated files include `apps/web/tsconfig.tsbuildinfo`,
   `apps/web/next-env.d.ts` and `apps/api/ai_ux_qa_api.egg-info`. Do not casually regenerate or delete them.
 - Live web needs the API at `NEXT_PUBLIC_API_BASE_URL` (default `http://localhost:8000/api`).

@@ -79,8 +79,8 @@ covers dashboard flows, keyboard focus and reduced motion. Install Chromium befo
 `pnpm --filter web exec playwright install --with-deps chromium`.
 
 Lefthook formats staged files and fixes ESLint per package before commit, then checks Tailwind;
-before push it runs validation. CI validates, tests and builds on `master` and `development`
-pushes and pull requests; E2E runs on manual dispatch and pull requests targeting `master`.
+before push it runs validation. CI validates, tests and builds on `main` and `development`
+pushes and pull requests; E2E runs on manual dispatch and pull requests targeting `main`.
 
 ## Python checks (unchanged)
 
